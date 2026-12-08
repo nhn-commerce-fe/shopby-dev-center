@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>샵바이 개발자 센터 — 릴리즈노트</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fe-sdk.cdn-nhncommerce.com https://cdn.jsdelivr.net; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self';"
+    />
 
     <!-- NCDS(NCUA) CDN CSS — @ncds/ui-admin 1.8 (package.json 버전과 major.minor 일치) -->
     <link
@@ -11,9 +15,12 @@
       href="https://fe-sdk.cdn-nhncommerce.com/@ncds/ui-admin/1.8/main.min.css"
     />
     <!-- diff2html 기본 CSS (소스 diff 뷰어 — 다크 테마 override 는 diff-viewer.css) -->
+    <!-- 버전 고정(3.8.6) + SRI: 기존 latest 참조와 바이트 단위로 동일함을 확인 후 고정 -->
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/diff2html/bundles/css/diff2html.min.css"
+      href="https://cdn.jsdelivr.net/npm/diff2html@3.8.6/bundles/css/diff2html.min.css"
+      integrity="sha384-auOCTR7JEOGk/iI/WK2O9uq5Roadfl+UKfz/FD4ESCHYX7wdVzjewjYV1J7P3ycj"
+      crossorigin="anonymous"
     />
     <script type="module" crossorigin src="./assets/index-Amu1EqfW.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DSuuuXz0.css">
